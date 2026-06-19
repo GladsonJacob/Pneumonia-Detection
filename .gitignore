@@ -1,0 +1,6 @@
+venv/
+data/
+my_images/
+*.zip
+*.h5
+*.keras
